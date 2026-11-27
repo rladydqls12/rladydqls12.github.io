@@ -1,0 +1,83 @@
+﻿/* Dev Portfolio v1의 기본 구조를 유지한 개인화 스타일 */
+:root { --ink: #24364b; --accent: #176b9a; }
+html { scroll-behavior: smooth; }
+body { font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; color: var(--ink); line-height: 1.8; }
+a { color: #12638e; }
+a:focus-visible, button:focus-visible { outline: 3px solid #df9c16; outline-offset: 5px; }
+.skip-link { position: fixed; top: -100px; left: 12px; padding: 10px 16px; background: white; z-index: 1100; }
+.skip-link:focus { top: 10px; }
+header a { padding: 12px 17px; font-weight: 600; }
+#lead { min-height: 650px; height: 88vh; max-height: 900px; }
+#lead-overlay { background: rgba(17, 57, 85, .90); }
+#lead-content { width: min(900px, 90%); }
+#lead-content h1 { font-size: clamp(3rem, 6vw, 5.2rem); line-height: 1.3; letter-spacing: .06em; margin: 15px 0 25px; }
+#lead-content h2 { color: #e0f1fa; font-size: clamp(1.35rem, 3vw, 2rem); line-height: 1.55; font-weight: 400; }
+#lead-content .eyebrow { font-size: 14px; color: #c3e2f4; letter-spacing: .2em; }
+.lead-summary { color: #e2edf3; margin: 22px 0 30px; font-size: 17px; }
+.btn-rounded-white { border-width: 2px; font-size: 16px; }
+#lead-down a { color: white; font-size: 14px; text-decoration: underline; }
+#about, #education, #projects, #skills { padding-top: 75px; padding-bottom: 75px; }
+#about p { color: #465365; margin-bottom: 16px; }
+#about .intro { color: var(--ink); font-size: 20px; font-weight: 600; }
+.heading { font-weight: 600; }
+.heading:after { height: 2px; background: var(--accent); top: calc(100% + 8px); }
+.education-block { padding: 28px; border-color: #d4dce4; border-radius: 5px; }
+.education-block h3 { font-weight: 600; }
+.education-block h4, .education-block p { color: #465365; }
+.education-block p { font-size: 16px; }
+.section-intro { color: #465365; margin: 0 auto 35px; padding: 0 18px; }
+.background-alt { background: #f3f6f9; }
+.project { display: flex; align-items: center; max-width: 1100px; margin: 0 auto 32px; border-radius: 7px; overflow: hidden; }
+.project-image { display: block; float: none; flex: 0 0 44%; margin: 0; padding: 20px; min-width: 0; }
+.project-image img { width: 100%; height: auto; display: block; border: 1px solid #d5dfe8; }
+.project-image figcaption { color: #596777; font-size: 14px; margin-top: 9px; line-height: 1.6; }
+.project-info { position: static; transform: none; margin: 0; padding: 30px; text-align: left; min-width: 0; }
+.project-info h3 { font-size: 23px; font-weight: 600; line-height: 1.5; color: var(--ink); }
+.project-info p { font-size: 16px; line-height: 1.8; color: #465365; }
+.project-info .project-label { font-size: 14px; font-weight: 700; color: #176b9a; letter-spacing: .04em; }
+.project-info .learning { color: #334b61; }
+.project-info .project-note { font-size: 14px; color: #5b6170; }
+.tags { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; margin: 20px 0; }
+.tags li { font-size: 14px; padding: 3px 10px; background: #e9f1f7; color: #294d65; border-radius: 4px; }
+.project-link { display: inline-block; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+#skills ul { max-width: 900px; }
+#skills li { font-size: 17px; padding: 8px 15px; background: #edf2f6; color: #294357; }
+#contact { background: #193f5d; padding: 60px 20px; }
+#contact h2 { font-weight: 600; }
+#contact p { color: #e5eef5; margin-bottom: 15px; }
+#contact .btn-rounded-white { margin-top: 15px; }
+footer { padding: 35px 0; }
+footer .copyright p, footer .social p { color: #596777; font-size: 14px; }
+footer .social a { display: inline; padding: 0; color: #12638e; }
+.top a { display: inline-block; padding: 14px 0; }
+#mobile-menu-open, #mobile-menu-close { border: 0; font-size: 16px; }
+@media (max-width: 992px) {
+ #lead { min-height: 580px; padding: 130px 15px 100px; height: auto; }
+ #lead-content { margin: auto; }
+ .project { flex-direction: column; }
+ .project-image { width: 100%; padding: 25px 25px 0; }
+ .project-image img { max-height: 380px; object-fit: contain; background: #f5f7fa; }
+ .project-info { width: 100%; padding: 28px; }
+}
+@media (max-width: 768px) {
+ #site-header { background: white; }
+ #mobile-menu-close { padding: 18px 25px; }
+ #mobile-menu-open { padding: 8px 14px; }
+ #menu { height: auto; }
+ #menu li { margin-bottom: 0; }
+ #about, #education, #projects, #skills { padding: 55px 20px; }
+ #lead-content { width: 100%; }
+ .project-image { display: block; }
+ .project-info h3 { font-size: 21px; }
+ .project-info { padding: 24px 20px; }
+ .education-block h3, .education-block .education-date { display: block; }
+ #lead-content a { font-size: 16px; padding: 12px 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+ html { scroll-behavior: auto; }
+ *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+body.active { z-index: auto; }
+#contact .contact-github { color: white; text-decoration: underline; }
+

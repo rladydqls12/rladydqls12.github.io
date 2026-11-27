@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="한경국립대학교 컴퓨터공학 전공 김용빈의 웹프로그래밍 학습 포트폴리오. 공공데이터 Mashup과 PWA 프로젝트를 소개합니다.">
+<title>김용빈 | 웹프로그래밍 포트폴리오</title>
+<link rel="icon" href="favicon.ico"><link rel="stylesheet" href="css/bootstrap.min.css"><link rel="stylesheet" href="css/styles.css"><link rel="stylesheet" href="css/custom.css"><script src="js/portfolio.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#about">본문으로 바로 가기</a>
+<button id="mobile-menu-open" class="shadow-large" type="button" aria-controls="site-header" aria-expanded="false">메뉴</button>
+<header id="site-header"><button id="mobile-menu-close" type="button">메뉴 닫기</button><nav aria-label="주요 메뉴"><ul id="menu" class="shadow">
+<li><a href="#lead">Home</a></li><li><a href="#about">About Me</a></li><li><a href="#education">Education</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li>
+</ul></nav></header>
+<main>
+<section id="lead" aria-labelledby="home-title"><div id="lead-content">
+<p class="eyebrow">WEB PROGRAMMING PORTFOLIO</p><h1 id="home-title">김용빈</h1><h2>배운 것을 웹으로 구현합니다.</h2>
+<p class="lead-summary">공공데이터를 지도와 연결하고,<br>웹 앱을 PWA로 확장한 수업 프로젝트를 소개합니다.</p><a href="#projects" class="btn-rounded-white">프로젝트 보기</a>
+</div><div id="lead-overlay" aria-hidden="true"></div><div id="lead-down"><a href="#about">About Me</a></div></section>
+<section id="about" aria-labelledby="about-title"><div class="container"><div class="row"><div class="col-md-4"><h2 id="about-title" class="heading">About Me</h2></div><div class="col-md-8">
+<p class="intro">안녕하세요. 한경국립대학교에서 컴퓨터공학을 전공하는 2학년 김용빈입니다.</p>
+<p>웹프로그래밍 수업에서 HTML로 화면을 구성하고, CSS와 Bootstrap으로 반응형 레이아웃을 만들며, JavaScript로 사용자 입력과 데이터를 처리하는 방법을 배우고 있습니다.</p>
+<p>이번 포트폴리오에는 공공 API와 Kakao Map을 연결한 Mashup, 그리고 Service Worker를 이용한 PWA 실습을 모았습니다. 각 프로젝트에서 구현한 기능과 학습 내용을 실제 실행 화면과 함께 정리했습니다.</p>
+</div></div></div></section>
+<section id="education" aria-labelledby="education-title"><h2 id="education-title" class="heading">Education</h2><div class="education-block"><h3>한경국립대학교</h3><span class="education-date">2학년</span><h4>컴퓨터공학 전공</h4><p>웹프로그래밍 수업을 통해 DOM과 이벤트 처리, Open API 활용, 반응형 웹, PWA 및 정적 웹사이트 배포를 실습하고 있습니다.</p></div></section>
+<section id="projects" class="background-alt" aria-labelledby="projects-title"><h2 id="projects-title" class="heading">Projects</h2><p class="section-intro">수업에서 직접 구현한 네 가지 웹 프로젝트</p><div class="container"><div class="row">
+<article class="project shadow-large" id="air-project">
+ <figure class="project-image"><a href="images/air-pollution.png" target="_blank" rel="noopener noreferrer" aria-label="Air Pollution Inquiry Mashup 실행 화면 크게 보기 (새 탭)"><img src="images/air-pollution.png" alt="서울 중구의 대기오염 측정 등급과 지도, 주간예보 표가 표시된 실제 실행 화면" loading="lazy" width="1400" height="453"></a><figcaption>실습과제 23 제출 문서의 배포 실행 화면</figcaption></figure>
+ <div class="project-info"><p class="project-label">실습과제 23 · MASHUP</p><h3>Air Pollution Inquiry Mashup</h3><p>시도를 선택하면 Kakao Map의 마커를 이동하고 AirKorea 측정정보를 조회합니다. 통합지수·미세먼지·오존·일산화탄소 등급과 초미세먼지 주간예보를 한 화면에서 확인할 수 있습니다.</p><p class="learning">학습 내용: XML 응답 처리, 지도 마커 갱신, Bootstrap 반응형 배치, Netlify Functions를 통한 API 요청.</p><p class="project-note">예보가 제공되지 않은 날짜에는 정보 없음으로 표시됩니다.</p><ul class="tags" aria-label="사용 기술"><li>JavaScript</li><li>Kakao Map</li><li>Open API</li><li>Bootstrap</li></ul><a class="project-link" href="https://jade-kitsune-25ed7f.netlify.app" target="_blank" rel="noopener noreferrer">대기오염정보 사이트 열기 <span class="sr-only">(새 탭)</span></a></div>
+</article>
+<article class="project shadow-large" id="events-project">
+ <figure class="project-image"><a href="images/seoul-events.png" target="_blank" rel="noopener noreferrer" aria-label="서울시 문화행사 알리미 PWA 실행 화면 크게 보기 (새 탭)"><img src="images/seoul-events.png" alt="교육 및 체험 분야의 서울시 문화행사 포스터와 행사 정보가 카드로 표시된 실제 검색 화면" loading="lazy" width="1400" height="784"></a><figcaption>실습과제 24-2 제출 문서의 검색 결과</figcaption></figure>
+ <div class="project-info"><p class="project-label">실습과제 24-2 · PWA</p><h3>서울시 문화행사 알리미 PWA</h3><p>공연 분야를 선택해 서울시 문화행사를 검색합니다. 행사 포스터와 이름, 기간, 공연장, 홈페이지 링크를 카드로 보여 주며, 기존 웹 앱에 설치 기능과 캐시를 추가했습니다.</p><p class="learning">학습 내용: JSON 데이터 필터링, Bootstrap 카드 배치, Web App Manifest와 Service Worker, 네트워크 우선 캐시.</p><p class="project-note">오프라인에서는 이전에 조회하여 캐시된 정보만 볼 수 있습니다.</p><ul class="tags" aria-label="사용 기술"><li>JavaScript</li><li>Bootstrap</li><li>Service Worker</li><li>Open API</li></ul><a class="project-link" href="https://seoul-event-notifier-pwa.netlify.app" target="_blank" rel="noopener noreferrer">문화행사 알리미 열기 <span class="sr-only">(새 탭)</span></a></div>
+</article>
+<article class="project shadow-large" id="library-project">
+ <figure class="project-image"><a href="images/seoul-library.png" target="_blank" rel="noopener noreferrer" aria-label="Kakao Map을 이용한 서울시 공공도서관 검색 Mashup 실행 화면 크게 보기 (새 탭)"><img src="images/seoul-library.png" alt="강남구 지도에 도서관 마커와 상세 정보가 표시된 선행 실습 21의 실제 화면" loading="lazy" width="1400" height="851"></a><figcaption>선행 실습 21에서 구현한 실제 지도 화면</figcaption></figure>
+ <div class="project-info"><p class="project-label">실습과제 22 · MASHUP</p><h3>Kakao Map을 이용한 서울시 공공도서관 검색 Mashup</h3><p>서울의 자치구를 선택하면 해당 지역의 지도를 표시하고 공공도서관 데이터를 조회합니다. 도서관 위치를 마커로 표시하고, 마커를 클릭하면 이름·주소 등 상세 정보를 확인할 수 있습니다.</p><p class="learning">학습 내용: 공공데이터와 지도 API 결합, 검색 범위와 마커 처리, InfoWindow, Netlify Functions를 통한 데이터 조회.</p><p class="project-note"></p><ul class="tags" aria-label="사용 기술"><li>HTML / CSS</li><li>JavaScript</li><li>Kakao Map</li><li>Open API</li></ul><a class="project-link" href="https://ephemeral-genie-57ae78.netlify.app" target="_blank" rel="noopener noreferrer">공공도서관 검색 열기 <span class="sr-only">(새 탭)</span></a></div>
+</article>
+<article class="project shadow-large" id="sound-project">
+ <figure class="project-image"><a href="images/soundboard.png" target="_blank" rel="noopener noreferrer" aria-label="SoundBoard PWA 실행 화면 크게 보기 (새 탭)"><img src="images/soundboard.png" alt="서로 다른 음원에 연결된 여섯 개 색상 패드가 있는 SoundBoard 실제 실행 화면" loading="lazy" width="1400" height="925"></a><figcaption>실습과제 24-1 제출 문서의 배포 실행 화면</figcaption></figure>
+ <div class="project-info"><p class="project-label">실습과제 24-1 · 추가 프로젝트</p><h3>SoundBoard PWA</h3><p>여섯 개 색상 패드를 누르면 각각 연결된 음원이 재생됩니다. 반복해서 누르면 음원이 처음부터 재생되며, 앱을 설치해 독립된 창으로 실행할 수 있습니다.</p><p class="learning">학습 내용: DOM 클릭 이벤트, HTML Audio 제어, Manifest 설정, 정적 파일과 음원 캐시.</p><p class="project-note">최초 온라인 접속에서 필요한 파일을 캐시한 뒤 오프라인에서 사용할 수 있습니다.</p><ul class="tags" aria-label="사용 기술"><li>HTML Audio</li><li>JavaScript</li><li>CSS</li><li>PWA</li></ul><a class="project-link" href="https://kaleidoscopic-marigold-abcfa4.netlify.app" target="_blank" rel="noopener noreferrer">SoundBoard 열기 <span class="sr-only">(새 탭)</span></a></div>
+</article>
+</div></div></section>
+<section id="skills" aria-labelledby="skills-title"><h2 id="skills-title" class="heading">Skills</h2><p class="section-intro">웹프로그래밍 실습에서 사용하고 학습한 기술입니다.</p><ul><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Bootstrap</li><li>DOM / Events</li><li>Fetch API</li><li>JSON / XML</li><li>Kakao Map API</li><li>Web App Manifest</li><li>Service Worker</li><li>Netlify Functions</li></ul></section>
+<section id="contact" aria-labelledby="contact-title"><h2 id="contact-title">Contact</h2><p>프로젝트와 학습 기록은 이 포트폴리오에서 확인하실 수 있습니다.</p><p id="contact-detail"><a class="contact-github" href="https://github.com/rladydqls12" target="_blank" rel="noopener noreferrer">GitHub 프로필 보기 <span class="sr-only">(새 탭)</span></a></p><a href="#projects" class="btn-rounded-white">프로젝트 다시 보기</a></section>
+</main>
+<footer><div class="container"><div class="row"><div class="col-sm-5 copyright"><p>&copy; <span id="current-year">2026</span> 김용빈</p></div><div class="col-sm-2 top"><a href="#lead" id="to-top">맨 위로</a></div><div class="col-sm-5 social"><p>Dev Portfolio template by <a href="https://github.com/RyanFitzgerald/devportfolio" target="_blank" rel="noopener noreferrer">Ryan Fitzgerald</a><br><a href="LICENSE.md">MIT License</a></p></div></div></div></footer>
+</body></html>
